@@ -3,7 +3,7 @@
 Here is the list of Long functions/subs under the namespace of LongExts, module Extensions. Select a function/sub:
 
 | Function/Sub             | Description |
-|:------------------------:|:-----:|
+|:-------------------------|:------|
 | Increment                | Increments the number
 | Decrement                | Decrements the number
 | ListDigits               | Makes a list of digits

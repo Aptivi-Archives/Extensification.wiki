@@ -3,7 +3,7 @@
 Here is the list of array functions/subs under the namespace of ArrayExts, module Extensions. Select a function/sub:
 
 | Function/Sub             | Description |
-|:------------------------:|:-----:|
+|:-------------------------|:------|
 | Add                      | Adds an entry to array
 | Remove                   | Removes an entry from array
 | ToArrayList              | Converts array to array list

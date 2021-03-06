@@ -3,7 +3,7 @@
 Here is the list of Double functions/subs under the namespace of DoubleExts, module Extensions. Select a function/sub:
 
 | Function/Sub             | Description |
-|:------------------------:|:-----:|
+|:-------------------------|:------|
 | Increment                | Increments the number
 | Decrement                | Decrements the number
 | ListDigitsBeforeDecimal  | Makes a list of digits before the decimal point

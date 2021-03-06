@@ -3,7 +3,7 @@
 Here is the list of dictionary functions/subs under the namespace of DictionaryExts, module Extensions. Select a function/sub:
 
 | Function/Sub             | Description |
-|:------------------------:|:-----:|
+|:-------------------------|:------|
 | GetKeyFromValue          | Gets a key from a value in the dictionary
 | GetIndexOfKey            | Gets an index from a key in the dictionary
 | CountFullEntries         | Gets how many non-empty items are there
@@ -25,5 +25,5 @@ Here is the list of dictionary functions/subs under the namespace of DictionaryE
 .NET Framework 4.5+ exclusive functions:
 
 | Function/Sub | Description |
-|:------------:|:-----:|
+|:-------------|:------|
 | TryAdd       | Attempts to add the specified key and value to the dictionary

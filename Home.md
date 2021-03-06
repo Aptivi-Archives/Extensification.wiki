@@ -3,7 +3,7 @@
 Welcome to the documentation of Extensification! Select any extension type in the list below:
 
 | Type                      |  Go to                |
-|:-------------------------:|:---------------------:|
+|:--------------------------|:----------------------|
 | Arrays                    | [[Array Extensions]]      |
 | Array lists               | [[ArrayList Extensions]]  |
 | Dictionaries              | [[Dictionary Extensions]] |

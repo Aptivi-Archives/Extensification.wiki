@@ -3,7 +3,7 @@
 Here is the list of array list functions/subs under the namespace of ArrayListExts, module Extensions. Select a function/sub:
 
 | Function/Sub             | Description |
-|:------------------------:|:-----:|
+|:-------------------------|:------|
 | ToList                   | Converts an array list to list of `Object`.
 | GetIndexOfEntry          | Gets index of an entry from the list
 | CountFullEntries         | Gets how many non-empty items are there

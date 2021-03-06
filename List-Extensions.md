@@ -3,7 +3,7 @@
 Here is the list of list functions/subs under the namespace of ListExts, module Extensions. Select a function/sub:
 
 | Function/Sub             | Description |
-|:------------------------:|:-----:|
+|:-------------------------|:------|
 | ToArrayList              | Converts list to array list
 | GetIndexFromEntry        | Gets indexes from entry
 | CountFullEntries         | Gets how many non-empty items are there

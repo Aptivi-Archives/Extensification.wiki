@@ -3,7 +3,7 @@
 Here is the list of Integer functions/subs under the namespace of IntegerExts, module Extensions. Select a function/sub:
 
 | Function/Sub             | Description |
-|:------------------------:|:-----:|
+|:-------------------------|:------|
 | Increment                | Increments the number
 | Decrement                | Decrements the number
 | ListDigits               | Makes a list of digits
