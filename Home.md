@@ -1,1 +1,16 @@
-Welcome to the documentation of Extensification! Select any function in the list of pages.
+## Welcome!
+
+Welcome to the documentation of Extensification! Select any extension type in the list below:
+
+| Type                      |  Go to                |
+|:-------------------------:|:---------------------:|
+| Arrays                    | [[Array Extensions]]      |
+| Array lists               | [[ArrayList Extensions]]  |
+| Dictionaries              | [[Dictionary Extensions]] |
+| Double-precision integers | [[Double Extensions]]     |
+| Integers                  | [[Integer Extensions]]    |
+| Lists                     | [[List Extensions]]       |
+| Long integers             | [[Long Extensions]]       |
+| Short integers            | [[Short Extensions]]      |
+| Single-precision integers | [[Single Extensions]]     |
+| Strings                   | [[String Extensions]]     |
