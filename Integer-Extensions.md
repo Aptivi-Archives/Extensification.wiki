@@ -1,6 +1,6 @@
 ## Integer Extensions
 
-Here is the list of Integer functions/subs under the namespace of IntegerExts, module Extensions. Select a function/sub:
+Here is the list of Integer functions/subs under the namespace of IntegerExts, module Extensions. They also apply to unsigned versions. Select a function/sub:
 
 | Function/Sub             | Description |
 |:-------------------------|:------|

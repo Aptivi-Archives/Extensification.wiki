@@ -1,6 +1,6 @@
 ## Long Extensions
 
-Here is the list of Long functions/subs under the namespace of LongExts, module Extensions. Select a function/sub:
+Here is the list of Long functions/subs under the namespace of LongExts, module Extensions. They also apply to unsigned versions. Select a function/sub:
 
 | Function/Sub             | Description |
 |:-------------------------|:------|

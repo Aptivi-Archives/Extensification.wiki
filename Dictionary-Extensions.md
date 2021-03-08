@@ -14,9 +14,14 @@ Here is the list of dictionary functions/subs under the namespace of DictionaryE
 | AddOrModify              | Adds or modifies an entry to dictionary
 | IncrementNumber (Integer)| Increments number value in key. The key will be created if not found.
 | IncrementNumber (Long)   | Increments number value in key. The key will be created if not found.
+| IncrementNumber (Short)  | Increments number value in key. The key will be created if not found.
+| IncrementNumber (Single) | Increments number value in key. The key will be created if not found.
+| IncrementNumber (Double) | Increments number value in key. The key will be created if not found.
 | DecrementNumber (Integer)| Decrements number value in key. The key will be created if not found.
 | DecrementNumber (Long)   | Decrements number value in key. The key will be created if not found.
-| TryRemove                | Tries to remove an entry from the array list
+| DecrementNumber (Short)  | Decrements number value in key. The key will be created if not found.
+| DecrementNumber (Single) | Decrements number value in key. The key will be created if not found.
+| DecrementNumber (Double) | Decrements number value in key. The key will be created if not found.
 | ContainsAnyOfInKeys      | Checks to see if the keys in dictionary contains any of the targets.
 | ContainsAnyOfInValues    | Checks to see if the values in dictionary contains any of the targets.
 | ContainsAllOfInKeys      | Checks to see if the keys in dictionary contains all of the targets.

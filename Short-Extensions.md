@@ -1,6 +1,6 @@
 ## Short Extensions
 
-Here is the list of Short functions/subs under the namespace of ShortExts, module Extensions. Select a function/sub:
+Here is the list of Short functions/subs under the namespace of ShortExts, module Extensions. They also apply to unsigned versions. Select a function/sub:
 
 | Function/Sub             | Description |
 |:-------------------------|:------|
