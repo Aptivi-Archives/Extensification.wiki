@@ -2,9 +2,9 @@
 
 Here is the list of Long functions/subs under the namespace of LongExts, module Extensions. They also apply to unsigned versions. Select a function/sub:
 
-| Function/Sub             | Description |
-|:-------------------------|:------|
-| Increment                | Increments the number
-| Decrement                | Decrements the number
-| ListDigits               | Makes a list of digits
-| IsArmstrong              | Checks to see if the number is an Armstrong number (sum of cube of each digit of number equals the number itself)
+| Function/Sub                       | Description |
+|:-----------------------------------|:------------|
+| [[Increment\|Inccrement Long]]     | Increments the number
+| [[Decrement\|Decrement Long]]      | Decrements the number
+| [[ListDigits\|ListDigits Long]]    | Makes a list of digits
+| [[IsArmstrong\|IsArmstrong Long]]  | Checks to see if the number is an Armstrong number (sum of cube of each digit of number equals the number itself)

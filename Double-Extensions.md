@@ -2,10 +2,10 @@
 
 Here is the list of Double functions/subs under the namespace of DoubleExts, module Extensions. Select a function/sub:
 
-| Function/Sub             | Description |
-|:-------------------------|:------|
-| Increment                | Increments the number
-| Decrement                | Decrements the number
-| ListDigitsBeforeDecimal  | Makes a list of digits before the decimal point
-| ListDigitsAfterDecimal   | Makes a list of digits after the decimal point
-| IsArmstrong              | Checks to see if the number is an Armstrong number (sum of cube of each digit of number equals the number itself)
+| Function/Sub                                               | Description |
+|:-----------------------------------------------------------|:------------|
+| [[Increment\|Increment Double]]                            | Increments the number
+| [[Decrement\|Decrement Double]]                            | Decrements the number
+| [[ListDigitsBeforeDecimal\|ListDigitsBeforeDecimal Double]]| Makes a list of digits before the decimal point
+| [[ListDigitsAfterDecimal\|ListDigitsAfterDecimal Double]]  | Makes a list of digits after the decimal point
+| [[IsArmstrong\|IsArmstrong Double]]                        | Checks to see if the number is an Armstrong number (sum of cube of each digit of number equals the number itself)

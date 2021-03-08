@@ -2,8 +2,8 @@
 
 Here is the list of Single functions/subs under the namespace of SingleExts, module Extensions. Select a function/sub:
 
-| Function/Sub                                              | Description |
-|:----------------------------------------------------------|:------------|
+| Function/Sub                                               | Description |
+|:-----------------------------------------------------------|:------------|
 | [[Increment\|Increment Single]]                            | Increments the number
 | [[Decrement\|Decrement Single]]                            | Decrements the number
 | [[ListDigitsBeforeDecimal\|ListDigitsBeforeDecimal Single]]| Makes a list of digits before the decimal point
