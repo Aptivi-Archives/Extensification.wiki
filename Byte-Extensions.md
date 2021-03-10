@@ -1,0 +1,10 @@
+## Byte Extensions
+
+Here is the list of byte functions/subs under the namespace of ByteExts, module Extensions. Select a function/sub:
+
+| Function/Sub                      | Description |
+|:----------------------------------|:------------|
+| [[Increment\|Increment Byte]]     | Increments the number
+| [[Decrement\|Decrement Byte]]     | Decrements the number
+| [[ListDigits\|ListDigits Byte]]   | Makes a list of digits
+| [[IsArmstrong\|IsArmstrong Byte]] | Checks to see if the number is an Armstrong number (sum of cube of each digit of number equals the number itself)

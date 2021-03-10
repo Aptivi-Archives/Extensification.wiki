@@ -6,6 +6,7 @@ Welcome to the documentation of Extensification! Select any extension type in th
 |:--------------------------|:--------------------------|
 | Arrays                    | [[Array Extensions]]      |
 | Array lists               | [[ArrayList Extensions]]  |
+| Bytes                     | [[Byte Extensions]]
 | Characters                | [[Char Extensions]]       |
 | Dictionaries              | [[Dictionary Extensions]] |
 | Double-precision integers | [[Double Extensions]]     |
