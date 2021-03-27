@@ -1,6 +1,6 @@
 ## String Extensions
 
-Here is the list of String functions/subs under the namespace of StringExts, module Extensions. Select a function/sub:
+Here is the list of String functions/subs under the namespace of StringExts, module Extensions, from Extensification.. Select a function/sub:
 
 | Function/Sub                                                                              | Description |
 |:------------------------------------------------------------------------------------------|:------------|

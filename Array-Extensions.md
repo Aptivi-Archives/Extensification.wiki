@@ -1,6 +1,6 @@
 ## Array Extensions
 
-Here is the list of array functions/subs under the namespace of ArrayExts, module Extensions. Select a function/sub:
+Here is the list of array functions/subs under the namespace of ArrayExts, module Extensions, from Extensification. Select a function/sub:
 
 | Function/Sub                                                 | Description |
 |:-------------------------------------------------------------|:------------|

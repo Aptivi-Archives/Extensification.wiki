@@ -1,6 +1,6 @@
 ## Single Extensions
 
-Here is the list of Single functions/subs under the namespace of SingleExts, module Extensions. Select a function/sub:
+Here is the list of Single functions/subs under the namespace of SingleExts, module Extensions, from Extensification.. Select a function/sub:
 
 | Function/Sub                                               | Description |
 |:-----------------------------------------------------------|:------------|

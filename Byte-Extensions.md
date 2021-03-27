@@ -1,6 +1,6 @@
 ## Byte Extensions
 
-Here is the list of byte functions/subs under the namespace of ByteExts, module Extensions. Select a function/sub:
+Here is the list of byte functions/subs under the namespace of ByteExts, module Extensions, from Extensification. Select a function/sub:
 
 | Function/Sub                      | Description |
 |:----------------------------------|:------------|

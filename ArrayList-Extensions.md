@@ -1,6 +1,6 @@
 ## ArrayList Extensions
 
-Here is the list of array list functions/subs under the namespace of ArrayListExts, module Extensions. Select a function/sub:
+Here is the list of array list functions/subs under the namespace of ArrayListExts, module Extensions, from Extensification. Select a function/sub:
 
 | Function/Sub                                                     | Description |
 |:-----------------------------------------------------------------|:------------|

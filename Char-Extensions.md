@@ -1,6 +1,6 @@
 ## Char Extensions
 
-Here is the list of character functions/subs under the namespace of CharExts, module Extensions. Select a function/sub:
+Here is the list of character functions/subs under the namespace of CharExts, module Extensions, from Extensification. Select a function/sub:
 
 | Function/Sub                        | Description |
 |:------------------------------------|:------------|

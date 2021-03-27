@@ -1,6 +1,6 @@
 ## Double Extensions
 
-Here is the list of Double functions/subs under the namespace of DoubleExts, module Extensions. Select a function/sub:
+Here is the list of Double functions/subs under the namespace of DoubleExts, module Extensions, from Extensification.. Select a function/sub:
 
 | Function/Sub                                               | Description |
 |:-----------------------------------------------------------|:------------|

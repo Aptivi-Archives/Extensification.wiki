@@ -1,6 +1,6 @@
 ## List Extensions
 
-Here is the list of list functions/subs under the namespace of ListExts, module Extensions. Select a function/sub:
+Here is the list of list functions/subs under the namespace of ListExts, module Extensions, from Extensification.. Select a function/sub:
 
 | Function/Sub                                               | Description |
 |:-----------------------------------------------------------|:------------|
