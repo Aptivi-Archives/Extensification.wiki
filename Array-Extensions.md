@@ -5,6 +5,7 @@ Here is the list of array functions/subs under the namespace of ArrayExts, modul
 | Function/Sub                                                 | Description |
 |:-------------------------------------------------------------|:------------|
 | [[Add\|Add Array]]                                           | Adds an entry to array
+| [[AddRange\|AddRange Array]]                                 | Adds a range of entries to array
 | [[Remove\|Remove Array]]                                     | Removes an entry from array
 | [[ToArrayList\|ToArrayList Array]]                           | Converts array to array list
 | [[GetIndexFromEntry\|GetIndexFromEntry Array]]               | Gets index from entry
