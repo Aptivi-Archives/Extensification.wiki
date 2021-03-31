@@ -23,6 +23,7 @@ Here is the list of String functions/subs under the namespace of StringExts, mod
 | [[Repeat\|Repeat String]]                                                                 | Repeats a string 'n' times
 | [[RemoveNullsOrWhitespacesAtTheEnd\|RemoveNullsOrWhitespacesAtTheEnd String]]             | Removes null characters or whitespaces at the end of the string
 | [[RemoveNullsOrWhitespacesAtTheBeginning\|RemoveNullsOrWhitespacesAtTheBeginning String]] | Removes null characters or whitespaces at the beginning of the string
+| [[Substring\|Substring String]]                                                           | Retrieves a substring
 
 .NET Framework 4.5+ exclusive functions
 
