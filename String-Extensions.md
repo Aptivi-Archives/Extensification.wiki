@@ -24,6 +24,7 @@ Here is the list of String functions/subs under the namespace of StringExts, mod
 | [[RemoveNullsOrWhitespacesAtTheEnd\|RemoveNullsOrWhitespacesAtTheEnd String]]             | Removes null characters or whitespaces at the end of the string
 | [[RemoveNullsOrWhitespacesAtTheBeginning\|RemoveNullsOrWhitespacesAtTheBeginning String]] | Removes null characters or whitespaces at the beginning of the string
 | [[Substring\|Substring String]]                                                           | Retrieves a substring
+| [[LRP\|LRP String]]                                                                       | Gets how many times does the program need to step n times on the string until it reaches the end of string.
 
 .NET Framework 4.5+ exclusive functions
 
