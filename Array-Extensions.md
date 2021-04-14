@@ -15,3 +15,4 @@ Here is the list of array functions/subs under the namespace of ArrayExts, modul
 | [[GetIndexesOfEmptyEntries\|GetIndexesOfEmptyEntries Array]] | Gets indexes of empty items
 | [[ContainsAnyOf\|ContainsAnyOf Array]]                       | Checks to see if the array contains any of the targets.
 | [[ContainsAllOf\|ContainsAllOf Array]]                       | Checks to see if the array contains all of the targets.
+| [[Stringify\|Stringify Array]]                               | Stringifies the char array

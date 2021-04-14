@@ -14,3 +14,4 @@ Here is the list of list functions/subs under the namespace of ListExts, module 
 | [[TryRemove\|TryRemove List]]                              | Tries to remove an entry from the array list
 | [[ContainsAnyOf\|ContainsAnyOf List]]                      | Checks to see if the array contains any of the targets.
 | [[ContainsAllOf\|ContainsAllOf List]]                      | Checks to see if the array contains all of the targets.
+| [[Stringify\|Stringify List]]                              | Stringifies the char array
