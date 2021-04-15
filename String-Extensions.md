@@ -10,6 +10,7 @@ Here is the list of String functions/subs under the namespace of StringExts, mod
 | [[FormatString\|FormatString String]]                                                     | Formats the string
 | [[RemoveSpacesFromBeginning\|RemoveSpacesFromBeginning String]]                           | Removes spaces from the beginning of the string
 | [[ReplaceAll\|ReplaceAll String]]                                                         | Replaces all the instances of strings with a string
+| [[ReplaceAllRange\|ReplaceAllRange String]]                                               | Replaces all the instances of strings with a range of strings
 | [[ShiftLetters\|ShiftLetters String]]                                                     | Shifts letters in a string either backwards or forward.
 | [[GetAsciiCodes\|GetAsciiCodes String]]                                                   | Gets list of ASCII codes from a string
 | [[GetAsciiCode\|GetAsciiCode String]]                                                     | Gets an ASCII code for a character
