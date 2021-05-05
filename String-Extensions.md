@@ -19,6 +19,10 @@ Here is the list of String functions/subs under the namespace of StringExts, mod
 | [[GetListOfRepeatedLetters\|GetListOfRepeatedLetters String]]                             | Gets the list of repeated letters
 | [[ContainsAnyOf\|ContainsAnyOf String]]                                                   | Checks to see if the string contains any of the target strings.
 | [[ContainsAllOf\|ContainsAllOf String]]                                                   | Checks to see if the string contains all of the target strings.
+| [[StartsWithAnyOf\|StartsWithAnyOf String]]                                               | Checks to see if the string starts with any of the target strings.
+| [[StartsWithAllOf\|StartsWithAllOf String]]                                               | Checks to see if the string starts with all of the target strings.
+| [[EndsWithAnyOf\|EndsWithAnyOf String]]                                                   | Checks to see if the string ends with any of the target strings.
+| [[EndsWithAllOf\|EndsWithAllOf String]]                                                   | Checks to see if the string ends with all of the target strings.
 | [[ConvertVTSequences\|ConvertVTSequences String]]                                         | Converts all of the VT sequence numbers enclosed in &lt; and &gt; marks to their appropriate VT sequence. For example, &lt;38;5;5&gt; will be converted to ChrW(&amp;H1B)[38;5;5m. Note that if you write spaces between &lt; and &gt; marks, it will not parse it.
 | [[Reverse\|Reverse String]]                                                               | Reverses the order of characters in a string
 | [[Repeat\|Repeat String]]                                                                 | Repeats a string 'n' times
