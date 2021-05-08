@@ -27,6 +27,7 @@ Here is the list of dictionary functions/subs under the namespace of DictionaryE
 | [[ContainsAnyOfInValues\|ContainsAnyOfInValues Dictionary]]       | Checks to see if the values in dictionary contains any of the targets.
 | [[ContainsAllOfInKeys\|ContainsAllOfInKeys Dictionary]]           | Checks to see if the keys in dictionary contains all of the targets.
 | [[ContainsAllOfInValues\|ContainsAllOfInValues Dictionary]]       | Checks to see if the values in dictionary contains all of the targets.
+| [[RenameKey\|RenameKey Dictionary]]                               | Renames a key in a dictionary that has the key type of string
 
 .NET Framework 4.5+ exclusive functions:
 
