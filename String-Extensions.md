@@ -32,6 +32,8 @@ Here is the list of String functions/subs under the namespace of StringExts, mod
 | [[LRP\|LRP String]]                                                                       | Gets how many times does the program need to step n times on the string until it reaches the end of string.
 | [[EncloseByDoubleQuotes\|EncloseByDoubleQuotes String]]                                   | Encloses a string by double quotations
 | [[ReleaseDoubleQuotes\|ReleaseDoubleQuotes String]]                                       | Releases a string from double quotations
+| [[SplitNewLines\|SplitNewLines String]]                                                   | Splits a string with new line (common)
+| [[SplitNewLinesCr\|SplitNewLinesCr String]]                                               | Variant of SplitNewLines with the exception of splitting vbCr
 
 .NET Framework 4.5+ exclusive functions
 
