@@ -15,6 +15,7 @@ Here is the list of dictionary functions/subs under the namespace of DictionaryE
 | [[AddOrModify\|AddOrModify Dictionary]]                           | Adds or modifies an entry to dictionary
 | [[AddOrRename\|AddOrRename Dictionary]]                           | Adds or renames an entry to dictionary to identify the copy number
 | [[AddOrIncrement\|AddOrIncrement Dictionary]]                     | Adds an entry or increments a value of an already-existing entry to dictionary
+| [[AddOrDecrement\|AddOrDecrement Dictionary]]                     | Adds an entry or decrements a value of an already-existing entry to dictionary
 | [[IncrementNumber\|IncrementNumber Dictionary]]                   | Increments number value in key. The key will be created if not found.
 | [[DecrementNumber\|DecrementNumber Dictionary]]                   | Decrements number value in key. The key will be created if not found.
 | [[ContainsAnyOfInKeys\|ContainsAnyOfInKeys Dictionary]]           | Checks to see if the keys in dictionary contains any of the targets.
