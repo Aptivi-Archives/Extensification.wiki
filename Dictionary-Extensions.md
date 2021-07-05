@@ -13,16 +13,10 @@ Here is the list of dictionary functions/subs under the namespace of DictionaryE
 | [[GetIndexesOfEmptyEntries\|GetIndexesOfEmptyEntries Dictionary]] | Gets indexes of empty items
 | [[AddIfNotFound\|AddIfNotFound Dictionary]]                       | Adds an entry to list if not found
 | [[AddOrModify\|AddOrModify Dictionary]]                           | Adds or modifies an entry to dictionary
-| [[IncrementNumber (Integer)\|IncrementNumber Dictionary]]         | Increments number value in key. The key will be created if not found.
-| [[IncrementNumber (Long)\|IncrementNumber Dictionary]]            | Increments number value in key. The key will be created if not found.
-| [[IncrementNumber (Short)\|IncrementNumber Dictionary]]           | Increments number value in key. The key will be created if not found.
-| [[IncrementNumber (Single)\|IncrementNumber Dictionary]]          | Increments number value in key. The key will be created if not found.
-| [[IncrementNumber (Double)\|IncrementNumber Dictionary]]          | Increments number value in key. The key will be created if not found.
-| [[DecrementNumber (Integer)\|DecrementNumber Dictionary]]         | Decrements number value in key. The key will be created if not found.
-| [[DecrementNumber (Long)\|DecrementNumber Dictionary]]            | Decrements number value in key. The key will be created if not found.
-| [[DecrementNumber (Short)\|DecrementNumber Dictionary]]           | Decrements number value in key. The key will be created if not found.
-| [[DecrementNumber (Single)\|DecrementNumber Dictionary]]          | Decrements number value in key. The key will be created if not found.
-| [[DecrementNumber (Double)\|DecrementNumber Dictionary]]          | Decrements number value in key. The key will be created if not found.
+| [[AddOrRename\|AddOrRename Dictionary]]                           | Adds or renames an entry to dictionary to identify the copy number
+| [[AddOrIncrement\|AddOrIncrement Dictionary]]                     | Adds an entry or increments a value of an already-existing entry to dictionary
+| [[IncrementNumber\|IncrementNumber Dictionary]]                   | Increments number value in key. The key will be created if not found.
+| [[DecrementNumber\|DecrementNumber Dictionary]]                   | Decrements number value in key. The key will be created if not found.
 | [[ContainsAnyOfInKeys\|ContainsAnyOfInKeys Dictionary]]           | Checks to see if the keys in dictionary contains any of the targets.
 | [[ContainsAnyOfInValues\|ContainsAnyOfInValues Dictionary]]       | Checks to see if the values in dictionary contains any of the targets.
 | [[ContainsAllOfInKeys\|ContainsAllOfInKeys Dictionary]]           | Checks to see if the keys in dictionary contains all of the targets.

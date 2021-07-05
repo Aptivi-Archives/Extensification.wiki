@@ -2,4 +2,4 @@
 
 This function decrements a character number by decrementation threshold.
 
-`Increment(ByVal Character As Char, ByVal IncrementThreshold As Integer)`
+`Decrement(ByVal Character As Char, ByVal DecrementThreshold As Integer)`
