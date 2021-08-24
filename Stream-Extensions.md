@@ -1,0 +1,12 @@
+## Stream Extensions
+
+Here is the list of array functions/subs under the namespace of StreamExts, module Extensions, from Extensification. Select a function/sub:
+
+| Function/Sub                          | Description |
+|:--------------------------------------|:------------|
+| [[TrySeek\|TrySeek Stream]]           | Tries to seek the stream
+| [[TrySetLength\|TrySetLength Stream]] | Tries to set the stream length
+| [[TryRead\|TryRead Stream]]           | Tries to read from the stream
+| [[TryReadByte\|TryReadByte Stream]]   | Tries to read a byte from the stream
+| [[TryWrite\|TryWrite Stream]]         | Tries to write from the stream
+| [[TryWriteByte\|TryWriteByte Stream]] | Tries to write a byte from the stream
