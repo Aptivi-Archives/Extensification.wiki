@@ -12,3 +12,5 @@ Here is the list of array functions/subs under the namespace of StreamExts, modu
 | [[TryWriteByte\|TryWriteByte Stream]] | Tries to write a byte from the stream
 | [[TryFlush\|TryFlush Stream]]         | Tries to flush the stream
 | [[TryGetBuffer\|TryGetBuffer Stream]] | Tries to return the array of unsigned bytes from which this stream was created
+| [[WriteAndSeek\|WriteAndSeek Stream]] | Writes to the stream and seeks the stream to the beginning, if possible.
+| [[ReadAndSeek\|ReadAndSeek Stream]]   | Reads from the stream and seeks the stream to the beginning, if possible.
