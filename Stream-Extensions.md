@@ -10,3 +10,4 @@ Here is the list of array functions/subs under the namespace of StreamExts, modu
 | [[TryReadByte\|TryReadByte Stream]]   | Tries to read a byte from the stream
 | [[TryWrite\|TryWrite Stream]]         | Tries to write from the stream
 | [[TryWriteByte\|TryWriteByte Stream]] | Tries to write a byte from the stream
+| [[TryFlush\|TryFlush Stream]]         | Tries to flush the stream
