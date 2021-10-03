@@ -9,3 +9,6 @@ Here is the list of Single functions/subs under the namespace of SingleExts, mod
 | [[ListDigitsBeforeDecimal\|ListDigitsBeforeDecimal Single]]| Makes a list of digits before the decimal point
 | [[ListDigitsAfterDecimal\|ListDigitsAfterDecimal Single]]  | Makes a list of digits after the decimal point
 | [[IsArmstrong\|IsArmstrong Single]]                        | Checks to see if the number is an Armstrong number (sum of cube of each digit of number equals the number itself)
+| [[Swap\|Swap Single]]                                      | Swaps the two numbers
+| [[SwapIfSourceLarger\|SwapIfSourceLarger Single]]          | Swaps the two numbers if the source is larger
+| [[SwapIfTargetLarger\|SwapIfTargetLarger Single]]          | Swaps the two numbers if the target is larger
